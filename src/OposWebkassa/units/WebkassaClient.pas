@@ -2773,7 +2773,7 @@ end;
 
 function TMoneyOperationCommand.GetAddress: WideString;
 begin
-  Result := 'MoneyOperation';
+  Result := 'api/MoneyOperation';
 end;
 
 procedure TMoneyOperationCommand.setData(const Value: TMoneyOperationResponse);
@@ -3198,7 +3198,7 @@ end;
 
 function TAuthCommand.GetAddress: WideString;
 begin
-  Result := 'Authorize';
+  Result := 'api/Authorize';
 end;
 
 procedure TAuthCommand.SetData(const Value: TAuthResponse);
